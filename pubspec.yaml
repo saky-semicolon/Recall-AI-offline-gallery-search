@@ -1,0 +1,44 @@
+name: recall_ai
+description: Private, offline search for your own photos.
+publish_to: 'none'
+version: 1.1.1+3
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  battery_plus: ^7.1.2
+  flutter:
+    sdk: flutter
+  flutter_onnxruntime: ^1.10.0
+  flutter_secure_storage: ^11.2.0
+  google_mlkit_text_recognition: ^1.0.3
+  image: ^4.13.1
+  image_picker: ^1.2.4
+  material_ui: ^1.1.0
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  photo_manager: ^3.12.0
+  photo_manager_image_provider: ^2.2.0
+  recall_media:
+    path: packages/recall_media
+  share_plus: ^13.3.1
+  sqlite3: ^3.9.3
+  workmanager: ^0.10.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/
+    - assets/places/
+
+# The SQLite build with encryption support.
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlite3mc
