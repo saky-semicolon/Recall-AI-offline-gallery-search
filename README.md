@@ -19,7 +19,13 @@ Android app has no network permission, so the system itself prevents uploads.
 
 ## Project Demo
 
-<video src="https://github.com/user-attachments/assets/YOUR-VIDEO-ID" controls width="100%"></video>
+<div align="center">
+
+<a href="https://github.com/saky-semicolon/Recall-AI-offline-gallery-search/blob/main/Recall%20AI-Intro.mp4">
+<img src="https://img.shields.io/badge/Watch%20Recall%20AI%20Demo-2563EB?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Recall AI Demo"/>
+</a>
+
+</div>
 
 
 ## Screenshots
