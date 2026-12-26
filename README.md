@@ -16,6 +16,18 @@ Android app has no network permission, so the system itself prevents uploads.
 > needs (Apple's MobileCLIP2-S2) allows non-commercial research only. The model is not in
 > this repository; a script downloads it.
 
+
+## Project Demo
+
+<div align="center">
+
+<a href="https://github.com/saky-semicolon/Recall-AI-offline-gallery-search/blob/main/Recall%20AI-Intro.mp4">
+<img src="https://img.shields.io/badge/Watch%20Recall%20AI%20Demo-2563EB?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Recall AI Demo"/>
+</a>
+
+</div>
+
+
 ## Screenshots
 
 | Welcome | Learning your photos | Searching "mountain" | Settings |
